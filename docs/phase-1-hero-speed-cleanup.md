@@ -78,3 +78,20 @@
 ### 3. Headline Gap Tightening & Badge Icon Resizing
 - Enlarged badge icon (`192139f`) to **30px** (`44px` box) for prominent executive clarity.
 - Reduced flex gaps in `81684ed` and `65adaae` from 10px to **8px/6px** and removed trailing space and padding on `d7f62e9` ("impactful"), bringing "impactful" and "solutions" into balanced, cohesive typography.
+
+---
+
+## Phase 4: Mobile Sticky Header & Dropdown Menu, Desktop Logo Resizing & Navy Sticky Header
+
+### 1. Mobile Header (Sticky & Dropdown System)
+- **Sticky on Mobile:** Made `#pxl-header-mobile` sticky at `top: 0` (`z-index: 99999`) with sleek padding (8px 16px) and a standard height (~60-65px).
+- **Dropdown Hamburger Menu:** Styled `.elementskit-menu-container` to open cleanly as a full-width dropdown underneath the header (`top: 100%`, `left: 0`, `width: 100%`) with dark navy background (`#061019`), subtle borders, and smooth shadows.
+- **Mobile Logo:** Sized to a balanced, standard `135px - 140px` (Template 17490).
+
+### 2. Desktop Logo Resizing (Template 8383)
+- Increased desktop logo from 150px to a balanced, prominent standard **175px** (`logo_max_w: 175px`, laptop: `160px`).
+
+### 3. Desktop / Laptop Sticky Header Refinement (Template 16831)
+- Replaced pure black background (`#000000`) with Deep Dark Navy Blue (**`#061019`**) matching the brand palette.
+- Reduced height from 120px to **65px** (`min_height: 65px`, padding `8px 24px`) for a sleek, non-intrusive look upon scrolling.
+- Re-aligned menu and 'ENQUIRE NOW' button side-by-side with 20px gap (clearing the old 70em fixed container width).
