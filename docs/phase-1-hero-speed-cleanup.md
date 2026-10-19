@@ -22,10 +22,12 @@
 - **Team Carousel & Heading:** Container (`c8a2262` - "An incredible Team of great minds") hidden across Desktop, Tablet, and Mobile.
 
 ### 4. Native Elementor Hero & Header Refinements (100% Native Controls)
-- **Static Theme Badge Icon (`pxl_icon` 192139f):** Removed `"icon_effect": "animation-spin"` and rolling entrance animation, rendering the official `flaticon flaticon-badge` statically as requested.
-- **Headline Clipping Fix (`pxl_heading` d7f62e9):** Removed negative margin (`top: -31px`) and tight letter-spacing on `[highlight text="impactful"]`. Added safe padding (`top: 4px, right: 12px, bottom: 4px`) and normalized line-height to 1.2, ensuring the word "impactful" is never cut off or clipped across all 7 responsive breakpoints.
+- **High-Res Authentic Video & Poster:** Replaced dark blurry globe poster (`B2.webp`) with high-res modern executive office poster (`InfisyncGlobal-B1.webp`). Set `background_video_start: 8` so the background video immediately plays the human collaboration scene matching the demo, completely bypassing the dark digital globe intro. Reduced overlay opacity to a vibrant, crisp 0.35.
+- **Header Aligned & 'ENQUIRE NOW' Button Visible:** Removed `70em` fixed width constraint on menu container that was pushing `ENQUIRE NOW` off-screen. Removed giant cyan pill background on active menu item (`HOME`). Restored right-aligned executive pill button for `ENQUIRE NOW` (`#1ECAD3`).
+- **Clean Subtitle (No Awkward Divider Line):** Removed `heading-subtitle-divider` which drew a harsh line across the hero section; now renders clean uppercase text with cyan accent.
+- **Polished Badge Box (`pxl_icon` 192139f):** Transformed thin outline rosette into the executive rounded badge box (`rgba(30, 202, 211, 0.25)` bg, `1px solid rgba(30, 202, 211, 0.45)` border, `10px` border-radius, `24px` icon size) matching the demo layout.
+- **Headline Clipping Fix (`pxl_heading` d7f62e9):** Removed negative margin (`top: -31px`), added safe clearance padding (`top: 4px, right: 12px, bottom: 4px`), and normalized line-height to 1.15 with cyan italic styling, ensuring zero clipping across all 7 responsive breakpoints.
 - **Executive CTA Button (`pxl_button` 9b2b7b6):** Standardized `"Start Your Global Journey"` to 44px executive height with equal 28px horizontal padding, centered text, and preserved native `pxl-btn-split` circular arrow micro-interaction.
-- **Secure Asset Upgrades:** Replaced all insecure `http://` asset and logo URLs in Header 8383 and Homepage 16137 with secure `https://` URLs to eliminate mixed-content warnings.
 
 ### 5. Speed & Cache Optimization
 - Flushed and regenerated Elementor internal CSS cache (`wp elementor flush-css`).
