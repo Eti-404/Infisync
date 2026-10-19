@@ -21,6 +21,12 @@
 ### 3. Hidden Team Section (About Us Page - ID 11668)
 - **Team Carousel & Heading:** Container (`c8a2262` - "An incredible Team of great minds") hidden across Desktop, Tablet, and Mobile.
 
-### 4. Speed & Cache Optimization
-- Flushed and regenerated Elementor internal CSS cache.
-- Purged LiteSpeed Cache site-wide.
+### 4. Native Elementor Hero & Header Refinements (100% Native Controls)
+- **Static Theme Badge Icon (`pxl_icon` 192139f):** Removed `"icon_effect": "animation-spin"` and rolling entrance animation, rendering the official `flaticon flaticon-badge` statically as requested.
+- **Headline Clipping Fix (`pxl_heading` d7f62e9):** Removed negative margin (`top: -31px`) and tight letter-spacing on `[highlight text="impactful"]`. Added safe padding (`top: 4px, right: 12px, bottom: 4px`) and normalized line-height to 1.2, ensuring the word "impactful" is never cut off or clipped across all 7 responsive breakpoints.
+- **Executive CTA Button (`pxl_button` 9b2b7b6):** Standardized `"Start Your Global Journey"` to 44px executive height with equal 28px horizontal padding, centered text, and preserved native `pxl-btn-split` circular arrow micro-interaction.
+- **Secure Asset Upgrades:** Replaced all insecure `http://` asset and logo URLs in Header 8383 and Homepage 16137 with secure `https://` URLs to eliminate mixed-content warnings.
+
+### 5. Speed & Cache Optimization
+- Flushed and regenerated Elementor internal CSS cache (`wp elementor flush-css`).
+- Purged LiteSpeed Cache site-wide (`wp litespeed-purge all`).
