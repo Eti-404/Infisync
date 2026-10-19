@@ -146,3 +146,22 @@
 - **Morphing Hamburger Button:** When the menu is active (`aria-expanded="true"` / `.active`), the 3 horizontal bars smoothly animate into an executive cyan **[ X ]** cross icon. Clicking it immediately closes the dropdown and returns to the initial state.
 - **Dedicated Dropdown Close Bar:** Restored and styled `.elementskit-nav-identity-panel` at the top of the dropdown with a prominent circular **[ ✕ ]** button (`border-radius: 50%`, `#1ECAD3` accent). Tapping either the cross on the header or the cross in the dropdown instantaneously closes the menu.
 
+---
+
+## Phase 8: Widescreen/Zoom Logo Sizing Fix & Mobile Hero Fallback Poster Sync
+
+### 1. Logo Widescreen & Zoom Resilience Fix (Templates 8383, 16831 & 17490)
+- **Problem:** When zooming out to 50% or on widescreen displays (min-width 2400px), the theme's legacy `logo_w_widescreen: 993px` kicked in, expanding the logo to nearly 1000px and causing it to overflow and get clipped/cut off on the left edge.
+- **Fix:**
+  - Removed the `993px` widescreen overrides across all header templates (Main 8383, Sticky 16831, Mobile 17490), fixing standard logo width to **170px** (laptop: 155px, mobile: 135px) with `height: auto` and `object-fit: contain`.
+  - Added global CSS safeguards ensuring the logo container never exceeds 175px regardless of viewport width or zoom factor (25% to 500%).
+
+### 2. Mobile Hero Video & Fallback Poster Sync (Home Page 16137)
+- **Problem:** On mobile screens, a dark digital globe image (`InfisyncGlobal-B2.webp`) was set as a static background overlay with `opacity: 1`, causing the globe image and the background video to show simultaneously as an awkward double-exposure.
+- **Fix:**
+  - Removed `background_overlay_image_mobile` entirely (`url: ""`), eliminating the static globe overlay.
+  - Set `background_video_fallback` and `background_image` to the high-res executive office poster (`InfisyncGlobal-B1.webp`), matching Desktop and Laptop behavior.
+  - Normalized mobile overlay opacity to **0.45** (`#000000`).
+  - Upon reload on mobile, the clean poster image appears first and seamlessly transitions into video playback, identical to desktop and laptop.
+
+
