@@ -98,11 +98,25 @@
 
 ---
 
-## Phase 5: Mobile Dropdown State Isolation & Header Cleanup
+## Phase 6: Mobile Sticky Header, Right-Aligned Compact 'ENQUIRE NOW' Button & Full Dropdown System
 
-### 1. Mobile Dropdown Closed State Fix
-- **Problem:** ElementsKit menu container was rendering statically below the mobile header even when closed, showing a cut-off logo and `[ X ]` close button overlapping the hero section.
-- **Fix:**
-  - Hidden closed state with `#pxl-header-elementor #pxl-header-mobile .elementskit-menu-container:not(.active) { display: none !important; visibility: hidden !important; }`.
-  - Hidden offcanvas elements `.elementskit-menu-header` and `.elementskit-menu-overlay` so no cut-off logo/icons appear.
-  - Active state `.elementskit-menu-container.active` drops down cleanly directly beneath the header with full width and `#061019` background.
+### 1. Hero Section Preservation
+- **Hero State:** Kept completely untouched as requested by the user after manual restoration of the original video and custom adjustments in Elementor.
+
+### 2. Mobile / Tablet Header Bar Layout (Screens <= 1199px)
+- **Sticky Header Bar:** Configured `#pxl-header-mobile` as `position: sticky !important; top: 0 !important;` with `#061019` dark navy background, sleek padding (`8px 16px`), and `z-index: 99999`, ensuring continuous access to the menu and CTA upon scrolling.
+- **Logo on Far Left:** Logo container (`9d1dd0b`) anchored to the far left with balanced standard width (`135px - 140px`).
+- **Right Action Container:** Grouped the compact **"ENQUIRE NOW"** button (`e9b81a2`) and **Hamburger menu** (`3807229`) side-by-side inside right container `41341e3` (`flex-direction: row`, `justify-content: flex-end`, `gap: 10px`, `margin-left: auto`), pinned cleanly to the far right.
+- **Compact 'ENQUIRE NOW' Button:** Styled to 32px height, 10.5px bold uppercase Montserrat typography, `#1ECAD3` cyan background with pill border radius (`100px`), and direct link to `/enquire/`.
+
+### 3. Hamburger Dropdown Navigation System
+- **Closed State:** 100% hidden (`display: none !important; opacity: 0; pointer-events: none;`) with zero DOM overlapping or click blocking on hero elements.
+- **Open State (Dropdown):** When hamburger is toggled (`.active`), drops down smoothly right beneath the sticky header bar (`position: fixed !important; top: 52px !important; width: 100vw !important; max-width: 100vw !important; max-height: calc(100vh - 52px) !important; background: #061019 !important; border-bottom: 2px solid #1ECAD3 !important; box-shadow: 0 20px 40px rgba(0,0,0,0.95) !important;`).
+- **All 5 Dedicated Menu Links:** Renders full list of navigation items:
+  1. `Home` (`https://infisyncglobal.com/`)
+  2. `About` (`https://infisyncglobal.com/about/`)
+  3. `Services` (`https://infisyncglobal.com/services/`)
+  4. `Blog` (`https://infisyncglobal.com/blog/`)
+  5. `Contact` (`https://infisyncglobal.com/contact-us/`)
+- **Seamless Navigation:** Full pointer-events and direct URL rendering ensure clicking any link instantly navigates to its dedicated page.
+- **Artifact Removal:** Hidden internal `.elementskit-nav-identity-panel` (cut-off favicon / `X` button) and dark overlay (`.elementskit-menu-overlay`) for a clean, pure dropdown UX.
