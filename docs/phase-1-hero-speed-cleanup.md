@@ -62,3 +62,19 @@
 ### 4. Smooth Page Reload & Performance Optimization
 - Removed heavy GSAP split-into-char and 3D rotate-x/y entrance animations from all hero widgets (`8c518ff`, `d7f62e9`, `6ca8414`, `10332eb`, `3a6ac0f`). Headings, badges, and text now render immediately upon page reload with zero FOUC, zero snapping, and silky smooth performance.
 - Flushed Elementor CSS cache (`wp elementor flush-css`) and purged LiteSpeed cache (`wp litespeed-purge all`).
+
+---
+
+## Phase 3: Video Autoplay Restoration, Button Spacing & Gap Refinements
+
+### 1. Video Autoplay Unfrozen
+- Removed `background_video_start` and `background_video_end: 0` that were causing Elementor's hosted background video handler to stall/freeze upon page reload.
+- High-bitrate enhanced video now plays seamlessly and loops continuously on page load across all devices.
+
+### 2. 'Start Your Global Journey' Button Spacing & Background Fix
+- Set top margin to a generous **36px** (`margin-top: 36px` desktop / `30px` laptop / `24px` mobile) to create proper breathing room and eliminate touching the headline above.
+- Switched button type from `pxl-btn-split` to `default` capsule mode, eliminating the duplicated icon and removing the dark background artifact behind the button.
+
+### 3. Headline Gap Tightening & Badge Icon Resizing
+- Enlarged badge icon (`192139f`) to **30px** (`44px` box) for prominent executive clarity.
+- Reduced flex gaps in `81684ed` and `65adaae` from 10px to **8px/6px** and removed trailing space and padding on `d7f62e9` ("impactful"), bringing "impactful" and "solutions" into balanced, cohesive typography.
