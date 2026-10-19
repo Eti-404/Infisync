@@ -1,28 +1,30 @@
-# Phase 2: Top Study & Global Destinations (Page 2 Corrections)
+# Phase 2: Top Study & Global Destinations (Exact Design Match)
 
 ## Summary of Implementation
-In strict accordance with Page 2 of `Infisync Global Corrections .pdf` and explicit client constraints:
-1. **100% Native Elementor Widgets & Containers (Zero Raw Code):**
-   - No custom raw HTML/CSS/JS widgets were created or used (`widgetType: html` was completely avoided).
-   - Entire section is composed exclusively of native Elementor Flexbox Containers (`elType: "container"`), native Heading widgets (`widgetType: "heading"`), and native Text-Editor widgets (`widgetType: "text-editor"`).
-2. **Outdated Flat Flags Section Hidden:**
-   - Previous flat flag grid widget (`eccad16`) was disabled across all devices via Elementor's native responsive visibility settings (`hide_desktop: "hidden-desktop"`, `hide_tablet: "hidden-tablet"`, `hide_mobile: "hidden-phone"`).
-3. **Executive 8-Destination Card Grid:**
-   - Subtitle / Eyebrow: `// TOP STUDY & GLOBAL DESTINATIONS` (Montserrat 13px, 700, `#1ECAD3`, uppercase, letter-spacing 2px).
-   - Main Title: `Top European Study & Business Destinations` (Montserrat 36px, 700, `#FFFFFF`).
-   - Description: `Infisync Global provides end-to-end student consultation, university admissions, visa guidance, and reliable business setup across top European nations.` (Inter 16px, `#A0AEC0`).
-   - 8 Destinations Implemented:
-     1. **Lithuania**: `Public Uni • Career • PR Pathway` | Badge: `EU SCHENGEN` | Landmark: Vilnius (Media ID: 18223)
-     2. **Sweden**: `Tech Hub • High Quality of Life` | Badge: `NORDIC INNOVATION` | Landmark: Stockholm (Media ID: 18224)
-     3. **Germany**: `Zero Tuition • World-Class Engineering` | Badge: `ECONOMIC POWERHOUSE` | Landmark: Berlin (Media ID: 18225)
-     4. **United Kingdom**: `World-Class Degrees • Global Career` | Badge: `TOP GLOBAL DEGREES` | Landmark: London (Media ID: 18226)
-     5. **Italy**: `Historic Universities • Cultural Hub` | Badge: `HISTORIC & SCHENGEN` | Landmark: Rome (Media ID: 18227)
-     6. **Estonia**: `Digital Hub • Fast Track Residency` | Badge: `DIGITAL RESIDENCY` | Landmark: Tallinn (Media ID: 18228)
-     7. **Czech Republic**: `Central EU Commerce • Affordable Study` | Badge: `CENTRAL EUROPE` | Landmark: Prague (Media ID: 18229)
-     8. **Malaysia**: `Top Asian Education • UK Curriculum` | Badge: `ASEAN EDUCATION` | Landmark: Kuala Lumpur (Media ID: 18230)
-4. **Responsive Grid & Width Standardization:**
-   - Container locked to standardized `1240px` boxed width, seamlessly aligning with the rest of the homepage.
-   - Desktop: 4 columns (`width: 23.5%`, `gap: 20px`).
-   - Tablet: 2 columns (`width: 48%`, `gap: 20px`).
-   - Mobile: 1 column (`width: 100%`, `gap: 16px`).
-   - Card Design: 16px border-radius, dark gradient overlay for 100% typography legibility, hover cyan glow and lift transition, clickable link pointing to consultation `/contact/`.
+In 100% strict adherence to the client's reference design screenshot and zero-raw-code guidelines:
+1. **100% Native Elementor Architecture:**
+   - Zero raw HTML/CSS/JS widgets (`widgetType: html` count: 0).
+   - Built exclusively with native Elementor Flexbox Containers (`elType: "container"`), native Heading widgets (`widgetType: "heading"`), and native Text-Editor widgets (`widgetType: "text-editor"`).
+2. **Exact Visual Match to Screenshot:**
+   - **Header Group:**
+     - **Eyebrow:** Pill badge `EU HUBS & GLOBAL DESTINATIONS` with cyan border (`#1ECAD3`), dark teal fill, Montserrat 11px bold, uppercase.
+     - **Main Title:** `Top European Study & Business Destinations` (Montserrat 36px bold, `#FFFFFF`).
+     - **Subtitle:** `Infisync Global provides end-to-end student consultation, university admissions, visa guidance, and reliable business setup across top European nations.` (Inter 15px, `#A0AEC0`).
+   - **Card Proportions & 2-Part Architecture:**
+     - 3-column landscape grid (`width: 31.8%`, `gap: 24px`) matching the wide card proportions in the reference screenshot.
+     - **Top Portion (Image):** Landmark photo with bottom gradient transition (`rgba(12, 21, 39, 0)` to `#0C1527`), top-right aligned badge pills (`LT Office Hub`, `Global HQ (Stockholm)`, `Asia Strategic Hub`).
+     - **Bottom Portion (Content):** Solid `#0C1527` dark slate background with bold white country name, exact bulleted tags, and bottom-right circular action button (`width: 36px`, dark teal `#0C3647`, right arrow `→`).
+   - **Exact Landmark Imagery & Copy:**
+     1. **Lithuania**: Photo ID 18234 | `LT Office Hub` badge | `Study • Business • Work • PR`
+     2. **Sweden**: Photo ID 18235 | `Global HQ (Stockholm)` badge | `Higher Ed • Tech Ventures`
+     3. **Germany**: Photo ID 18232 | `Public Universities • Engineering`
+     4. **Estonia**: Photo ID 18233 | `E-Residency • Tech Startups`
+     5. **Czech Republic**: Photo ID 18236 | `Central EU Commerce • Affordable Study`
+     6. **Malaysia**: Photo ID 18230 | `Asia Strategic Hub` cyan badge | `SE Asia Gateway • UK Curriculum Campuses` (cyan text `#1ECAD3`)
+     7. **United Kingdom**: Photo ID 18226 | `UK Global Career Hub` badge | `World-Class Degrees • Global Career`
+     8. **Italy**: Photo ID 18227 | `Historic & Cultural Hub` badge | `Historic Universities • Cultural Hub`
+3. **Responsive Grid:**
+   - Desktop/Laptop: 3-column wide cards (`width: 31.8%`).
+   - Tablet: 2-column cards (`width: 48%`).
+   - Mobile: 1-column full width (`width: 100%`).
+   - Standardized `1240px` boxed section width.
