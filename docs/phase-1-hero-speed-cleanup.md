@@ -95,3 +95,14 @@
 - Replaced pure black background (`#000000`) with Deep Dark Navy Blue (**`#061019`**) matching the brand palette.
 - Reduced height from 120px to **65px** (`min_height: 65px`, padding `8px 24px`) for a sleek, non-intrusive look upon scrolling.
 - Re-aligned menu and 'ENQUIRE NOW' button side-by-side with 20px gap (clearing the old 70em fixed container width).
+
+---
+
+## Phase 5: Mobile Dropdown State Isolation & Header Cleanup
+
+### 1. Mobile Dropdown Closed State Fix
+- **Problem:** ElementsKit menu container was rendering statically below the mobile header even when closed, showing a cut-off logo and `[ X ]` close button overlapping the hero section.
+- **Fix:**
+  - Hidden closed state with `#pxl-header-elementor #pxl-header-mobile .elementskit-menu-container:not(.active) { display: none !important; visibility: hidden !important; }`.
+  - Hidden offcanvas elements `.elementskit-menu-header` and `.elementskit-menu-overlay` so no cut-off logo/icons appear.
+  - Active state `.elementskit-menu-container.active` drops down cleanly directly beneath the header with full width and `#061019` background.
