@@ -19,7 +19,7 @@ In 100% strict adherence to the client's close-up reference screenshots and zero
      - Text: `Infisync Global provides end-to-end student consultation, university admissions, visa guidance, and reliable business setup across top European nations.`
      - Typography: `Inter`, 15px, line-height 1.55, color `#94A3B8`.
      - Layout: Centered with max-width `630px` (ensuring line 1 breaks precisely at `and` as in the reference screenshot).
-3. **Card Architecture & Proportions (Screenshots 1 & 2 Match):**
+3. **Card Architecture & Compact Action Button (Refined Match):**
    - **Outer Container:** `#08101E` dark navy background, `1px solid rgba(0, 180, 200, 0.32)` border, `20px` border-radius, `0 10px 26px rgba(0,0,0,0.5)` drop shadow.
    - **Top Portion (Image):**
      - Landmark photo with linear gradient overlay: `rgba(8, 16, 30, 0)` at 45% to `#08101E` at 100% with `background_overlay_opacity: 1.0` (eliminating any seam between the image and content bar).
@@ -36,7 +36,10 @@ In 100% strict adherence to the client's close-up reference screenshots and zero
      - Tags: `Inter`, font-size 12px, font-weight 500.
        - **Malaysia:** Highlighted in vibrant cyan `#00D2DF` (`SE Asia Gateway • UK Curriculum Campuses`).
        - **Other destinations:** `#94A3B8` slate gray (`Study • Business • Work • PR`, etc.).
-     - Action Button: Circular 34px container, `#083244` dark teal background, `1px solid rgba(0, 210, 223, 0.45)`, cyan right arrow `→` (`#00D2DF`).
+     - **Compact Action Button:**
+       - Squircle 32px x 32px shape (`border-radius: 10px`).
+       - Background: `#083244` dark teal, `1px solid rgba(0, 210, 223, 0.45)`.
+       - **Arrow Size:** Refined from 16px down to sleek, delicate **11px** (`font-weight: 600`, color `#00D2DF`), perfectly matching the reference close-up.
 4. **Responsive Grid & Centered Alignment:**
    - 3-column landscape grid (`width: 31.8%`, `gap: 24px 28px`), centered alignment (`justify-content: center`).
    - Tablet: 2 columns (`width: 48%`).
