@@ -23,24 +23,30 @@ In 100% strict adherence to the client's close-up reference screenshots and zero
    - **Outer Container:** `#08101E` dark navy background, `1px solid rgba(0, 180, 200, 0.32)` border, `20px` border-radius, `0 10px 26px rgba(0,0,0,0.5)` drop shadow.
    - **Top Portion (Image):**
      - Landmark photo with linear gradient overlay: `rgba(8, 16, 30, 0)` at 45% to `#08101E` at 100% with `background_overlay_opacity: 1.0` (eliminating any seam between the image and content bar).
-     - Top-right badges:
-       - **Malaysia:** Solid cyan pill `#00B4C6` with white bold text `Asia Strategic Hub`.
-       - **Lithuania:** `LT Office Hub` pill.
-       - **Sweden:** `Global HQ (Stockholm)` pill.
-       - **UK:** `UK Global Career Hub` pill.
-       - **Italy:** `Historic & Cultural Hub` pill.
-       - **Germany, Estonia, Czech Republic:** Clean without top badges (matching screenshot).
+     - Top-right badges (Compact Fixed-Width Pills, `--flex-grow: 0`, `--flex-shrink: 0`):
+       - **Malaysia:** Solid cyan pill `#00B4C6` with white bold text `Asia Strategic Hub` (width `140px`).
+       - **Lithuania:** `LT Office Hub` pill (width `115px`).
+       - **Sweden:** `Global HQ (Stockholm)` pill (width `165px`).
+       - **UK:** `UK Global Career Hub` pill (width `165px`).
+       - **Italy:** `Historic & Cultural Hub` pill (width `165px`).
+       - **Germany, Estonia, Czech Republic:** Clean without top badges (matching reference screenshot).
    - **Bottom Portion (Content):**
      - Solid `#08101E` background.
      - Country Name: `Inter`, font-weight 800, 19px, letter-spacing `-0.4px`, `#FFFFFF`.
      - Tags: `Inter`, font-size 12px, font-weight 500.
        - **Malaysia:** Highlighted in vibrant cyan `#00D2DF` (`SE Asia Gateway • UK Curriculum Campuses`).
        - **Other destinations:** `#94A3B8` slate gray (`Study • Business • Work • PR`, etc.).
-     - **Compact Action Button:**
-       - Squircle 32px x 32px shape (`border-radius: 10px`).
+     - **Compact Action Squircle Button (Fixed 36px x 36px, NO Stretch):**
+       - Constrained via `content_width: "full"`, `width: 36px`, `min_height: 36px`, `_flex_size: "none"`, `_flex_align_self: "center"` (generates `--width: 36px; --flex-grow: 0; --flex-shrink: 0; --align-self: center;`).
+       - Squircle shape with `border-radius: 10px`.
        - Background: `#083244` dark teal, `1px solid rgba(0, 210, 223, 0.45)`.
-       - **Arrow Size:** Refined from 16px down to sleek, delicate **11px** (`font-weight: 600`, color `#00D2DF`), perfectly matching the reference close-up.
-4. **Responsive Grid & Centered Alignment:**
+       - **Arrow:** Elementor native `icon` widget (`fas fa-arrow-right`, 13px, color `#00D2DF`), centered and crisp, matching reference close-up.
+4. **Resolution of Stretched Background Boxes:**
+   - **Eyebrow Badge:** Fixed `--width: 255px; --align-self: center; --flex-grow: 0; --flex-shrink: 0;`. Removed `margin: auto` which caused invalid `autopx` in Elementor CSS. Now tightly hugs content and sits centered above the main title.
+   - **Card Action Buttons:** Replaced unconstrained flex container with fixed 36px squircle container (`_flex_size: "none"`), eliminating the wide stretched pill shape.
+   - **Destination Badges:** Constrained all landmark badges with explicit width and `_flex_size: "none"` so they remain compact pills in the top-right corner.
+   - **Clean Elementor Tree:** Completely purged legacy hidden raw HTML widgets (`eccad16`, `6d352e0`, `7067ced`) from section elements.
+5. **Responsive Grid & Centered Alignment:**
    - 3-column landscape grid (`width: 31.8%`, `gap: 24px 28px`), centered alignment (`justify-content: center`).
    - Tablet: 2 columns (`width: 48%`).
    - Mobile: 1 column (`width: 100%`).
