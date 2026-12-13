@@ -4,7 +4,7 @@ Checked `https://infisyncglobal.com` on Dec 13, 2026.
 
 ## Current outage
 
-Every endpoint checked (`/`, `/wp-json/`, `/wp-login.php`, `/robots.txt`) returns `HTTP 500`. Because WordPress stops at the critical error screen before `wp-json` can respond, the fatal PHP trace needs to be checked directly in Hostinger's PHP error log or `wp-content/debug.log`.
+Every endpoint checked (`/`, `/wp-json/`, `/wp-login.php`, `/robots.txt`) returns `HTTP 500`. Because WordPress stops at the critical error screen before `wp-json` can respond, the fatal PHP trace needs to be checked directly in the server's PHP error log or `wp-content/debug.log`.
 
 ## Prior site work (Phases 1-5)
 
