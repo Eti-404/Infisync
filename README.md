@@ -1,16 +1,21 @@
 # Infisync Global
 
-Elementor updates, phase docs, and current site status for [infisyncglobal.com](https://infisyncglobal.com).
+Website updates, Elementor templates, project notes, and current site status for [infisyncglobal.com](https://infisyncglobal.com).
+
+## Basic info
+
+- **Live site:** https://infisyncglobal.com
+- **Platform:** WordPress with Elementor, GTranslate, LiteSpeed Cache, and Wordfence Security
 
 ## Live status right now
 
-The live site is currently down with an **HTTP 500 Internal Server Error** across `/`, `/wp-json/`, `/wp-login.php`, and `/robots.txt`. WordPress is returning its critical error screen on authenticated checks too, so a PHP fatal error is firing during bootstrap. See `docs/incident-500-critical-error.md` for recovery steps via the host error logs.
+The live site is currently returning an **HTTP 500 Internal Server Error** across `/`, `/wp-json/`, and `/robots.txt`. WordPress outputs its critical error page on signed-in requests as well, meaning a PHP fatal error is occurring during WordPress startup. See `docs/incident-500-critical-error.md` for recovery steps.
 
-## Branch history
+## What's in this repo
 
-Work from the previous 5 correction phases is kept on the feature branches and documented in `docs/`:
-- `feature/hero-speed-cleanup` (`docs/phase-1-hero-speed-cleanup.md`)
-- `feature/destinations-flags` (`docs/phase-2-destinations-flags.md`)
-- `feature/testimonials-contact-cleanup` (`docs/phase-3-testimonials-contact-cleanup.md`)
-- `feature/gtranslate-blogs` (`docs/phase-4-gtranslate-blogs.md`)
-- `feature/education-talent-pathways` (`docs/phase-5-education-talent-pathways.md`)
+- `docs/phase-1-hero-speed-cleanup.md` through `docs/phase-5-education-talent-pathways.md` - Elementor, GTranslate, blog, and layout updates
+- `docs/post-phase5-hardening-and-media.md` - later UI refinements, Wordfence setup, visa section centering, and hero video optimization
+- `docs/incident-500-critical-error.md` - notes on the current HTTP 500 critical error
+- `templates/` - exported Elementor JSON layouts (`16137` destinations, `11150` Education & Talent Pathways) and centered visa guide HTML
+- `assets/favicon-infisync-global.png` - site favicon
+- `ANALYSIS.md` and `STATUS.md` - full recap and current live status
